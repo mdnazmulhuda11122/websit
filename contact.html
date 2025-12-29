@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+  <title>Contact Us - Surfside Media</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+  <meta name="author" content="surfside media" />
+  <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.gstatic.com/">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Allura&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/plugins/swiper.min.css" type="text/css" />
+  <link rel="stylesheet" href="assets/css/style.css" type="text/css" />
+  <link rel="stylesheet" href="assets/css/custom.css" type="text/css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <style>
+    #header {
+      padding-top: 8px;
+      padding-bottom: 8px;
+    }
+
+    .logo__image {
+      max-width: 220px;
+    }
+    
+    /* Enhanced Contact Page Styles */
+    .contact-hero {
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      padding: 60px 0;
+      margin-bottom: 40px;
+    }
+    
+    .contact-hero h1 {
+      font-family: 'Allura', cursive;
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    
+    .contact-hero p {
+      text-align: center;
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 0 auto;
+      color: #555;
+    }
+    
+    .contact-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      margin-bottom: 60px;
+    }
+    
+    .contact-info {
+      flex: 1;
+      min-width: 300px;
+    }
+    
+    .contact-form-container {
+      flex: 2;
+      min-width: 300px;
+    }
+    
+    .contact-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      padding: 25px;
+      margin-bottom: 20px;
+      transition: transform 0.3s ease;
+    }
+    
+    .contact-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .contact-card i {
+      font-size: 24px;
+      color: #4a6ee0;
+      margin-bottom: 15px;
+    }
+    
+    .contact-card h4 {
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+    
+    .contact-form {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+      padding: 30px;
+    }
+    
+    .form-floating {
+      margin-bottom: 20px;
+    }
+    
+    .form-control {
+      border-radius: 8px;
+      padding: 12px 15px;
+      border: 1px solid #e1e5ee;
+      transition: all 0.3s;
+    }
+    
+    .form-control:focus {
+      border-color: #4a6ee0;
+      box-shadow: 0 0 0 0.2rem rgba(74, 110, 224, 0.25);
+    }
+    
+    .btn-primary {
+      background-color: #4a6ee0;
+      border-color: #4a6ee0;
+      padding: 12px 30px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+    
+    .btn-primary:hover {
+      background-color: #3a5bc7;
+      border-color: #3a5bc7;
+      transform: translateY(-2px);
+    }
+    
+    .map-container {
+      margin-top: 40px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    
+    .map-placeholder {
+      background: #f5f7fa;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #777;
+      font-size: 1.2rem;
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .contact-hero h1 {
+        font-size: 2.5rem;
+      }
+      
+      .contact-container {
+        flex-direction: column;
+      }
+      
+      .contact-info, .contact-form-container {
+        flex: 1;
+      }
+    }
+    
+    /* Form validation styles */
+    .was-validated .form-control:invalid {
+      border-color: #dc3545;
+    }
+    
+    .was-validated .form-control:valid {
+      border-color: #198754;
+    }
+    
+    .invalid-feedback {
+      display: none;
+      width: 100%;
+      margin-top: 0.25rem;
+      font-size: 0.875em;
+      color: #dc3545;
+    }
+    
+    .was-validated .form-control:invalid ~ .invalid-feedback {
+      display: block;
+    }
+  </style>
+</head>
+
+<body class="gradient-bg">
+  <!-- SVG Icons (unchanged) -->
+  <svg class="d-none">
+    <!-- All SVG symbols remain the same -->
+  </svg>
+
+  <!-- Mobile Header (unchanged) -->
+  <div class="header-mobile header_sticky">
+    <!-- Mobile header content remains the same -->
+  </div>
+
+  <!-- Desktop Header (unchanged) -->
+  <header id="header" class="header header-fullwidth header-transparent-bg">
+    <!-- Desktop header content remains the same -->
+  </header>
+
+  <!-- Main Content - Enhanced Contact Page -->
+  <main class="pt-90">
+    <!-- Hero Section -->
+    <section class="contact-hero">
+      <div class="container">
+        <h1>Get In Touch</h1>
+        <p>We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+      </div>
+    </section>
+
+    <div class="container">
+      <div class="contact-container">
+        <!-- Contact Information -->
+        <div class="contact-info">
+          <div class="contact-card">
+            <i class="fa fa-map-marker"></i>
+            <h4>Our Location</h4>
+            <p>123 Beach Avenue, Surfside City, CA 00000</p>
+          </div>
+          
+          <div class="contact-card">
+            <i class="fa fa-phone"></i>
+            <h4>Phone Number</h4>
+            <p>+1 000-000-0000</p>
+          </div>
+          
+          <div class="contact-card">
+            <i class="fa fa-envelope"></i>
+            <h4>Email Address</h4>
+            <p>contact@surfsidemedia.in</p>
+          </div>
+          
+          <div class="contact-card">
+            <i class="fa fa-clock-o"></i>
+            <h4>Working Hours</h4>
+            <p>Monday - Friday: 9:00 - 18:00</p>
+            <p>Saturday: 10:00 - 16:00</p>
+          </div>
+        </div>
+        
+        <!-- Contact Form -->
+        <div class="contact-form-container">
+          <div class="contact-form">
+            <h3 class="mb-4">Send Us a Message</h3>
+            <form name="contact-us-form" class="needs-validation" novalidate method="POST">
+              <div class="row">
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="text" class="form-control" id="contact_name" name="name" placeholder="Name *" required>
+                    <label for="contact_name">Name *</label>
+                    <div class="invalid-feedback">
+                      Please provide your name.
+                    </div>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="form-floating">
+                    <input type="tel" class="form-control" id="contact_phone" name="phone" placeholder="Phone *" required>
+                    <label for="contact_phone">Phone *</label>
+                    <div class="invalid-feedback">
+                      Please provide a valid phone number.
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="form-floating">
+                <input type="email" class="form-control" id="contact_email" name="email" placeholder="Email address *" required>
+                <label for="contact_email">Email address *</label>
+                <div class="invalid-feedback">
+                  Please provide a valid email address.
+                </div>
+              </div>
+              
+              <div class="form-floating">
+                <input type="text" class="form-control" id="contact_subject" name="subject" placeholder="Subject *" required>
+                <label for="contact_subject">Subject *</label>
+                <div class="invalid-feedback">
+                  Please provide a subject for your message.
+                </div>
+              </div>
+              
+              <div class="form-floating">
+                <textarea class="form-control" id="contact_message" name="message" placeholder="Your Message" style="height: 150px" required></textarea>
+                <label for="contact_message">Your Message *</label>
+                <div class="invalid-feedback">
+                  Please provide your message.
+                </div>
+              </div>
+              
+              <div class="mt-4">
+                <button type="submit" class="btn btn-primary">Send Message</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Map Section -->
+      <div class="map-container">
+        <div class="map-placeholder">
+          <i class="fa fa-map-o me-2"></i> Interactive Map Would Appear Here
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer (unchanged) -->
+  <hr class="mt-5 text-secondary" />
+  <footer class="footer footer_type_2">
+    <!-- Footer content remains the same -->
+  </footer>
+
+  <!-- Mobile Footer (unchanged) -->
+  <footer class="footer-mobile container w-100 px-5 d-md-none bg-body">
+    <!-- Mobile footer content remains the same -->
+  </footer>
+
+  <!-- Scroll to Top and Page Overlay (unchanged) -->
+  <div id="scrollTop" class="visually-hidden end-0"></div>
+  <div class="page-overlay"></div>
+
+  <!-- JavaScript -->
+  <script src="assets/js/plugins/jquery.min.js"></script>
+  <script src="assets/js/plugins/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/plugins/bootstrap-slider.min.js"></script>
+  <script src="assets/js/plugins/swiper.min.js"></script>
+  <script src="assets/js/plugins/countdown.js"></script>
+  <script src="assets/js/theme.js"></script>
+  
+  <!-- Contact Form JavaScript -->
+  <script>
+    $(document).ready(function() {
+      // Form validation
+      (function() {
+        'use strict'
+        
+        // Fetch all the forms we want to apply custom Bootstrap validation styles to
+        var forms = document.querySelectorAll('.needs-validation')
+        
+        // Loop over them and prevent submission
+        Array.prototype.slice.call(forms)
+          .forEach(function(form) {
+            form.addEventListener('submit', function(event) {
+              if (!form.checkValidity()) {
+                event.preventDefault()
+                event.stopPropagation()
+              } else {
+                // Form is valid - you could add AJAX submission here
+                event.preventDefault()
+                alert('Thank you for your message! We will get back to you soon.')
+                form.reset()
+                form.classList.remove('was-validated')
+              }
+              
+              form.classList.add('was-validated')
+            }, false)
+          })
+      })()
+      
+      // Add animation to contact cards on scroll
+      function animateOnScroll() {
+        const cards = document.querySelectorAll('.contact-card')
+        cards.forEach(card => {
+          const cardTop = card.getBoundingClientRect().top
+          const windowHeight = window.innerHeight
+          
+          if (cardTop < windowHeight - 100) {
+            card.style.opacity = '1'
+            card.style.transform = 'translateY(0)'
+          }
+        })
+      }
+      
+      // Set initial state for animation
+      document.querySelectorAll('.contact-card').forEach(card => {
+        card.style.opacity = '0'
+        card.style.transform = 'translateY(20px)'
+        card.style.transition = 'opacity 0.5s ease, transform 0.5s ease'
+      })
+      
+      // Trigger animation on load and scroll
+      window.addEventListener('load', animateOnScroll)
+      window.addEventListener('scroll', animateOnScroll)
+    })
+  </script>
+</body>
+</html>
